@@ -1,3 +1,5 @@
+import brandLogo from '../assets/images/logo.png';
+
 export type PortfolioCategory =
   | 'All'
   | 'Wardrobes'
@@ -13,7 +15,6 @@ export interface NavItem {
 
 export interface ServiceItem {
   id: string;
-  number: string;
   title: string;
   description: string;
   image: string;
@@ -33,7 +34,6 @@ export interface PortfolioProject {
 }
 
 export interface ApproachPillar {
-  number: string;
   title: string;
   description: string;
 }
@@ -53,7 +53,7 @@ export const siteConfig = {
     name: 'Sampejas Furnitures',
     shortName: 'Sampejas',
     tagline: 'Crafting Spaces, Defining Elegance',
-    logoPath: '/assets/aistudio/WhatsApp_Image_2026-12-07_at_2.20.43_PM_56e05f8f.jpeg',
+    logoPath: brandLogo,
     footerDescription:
       'Custom furniture design, production, and on-site installation for homes, apartments, and commercial interiors.',
   },
@@ -64,13 +64,13 @@ export const siteConfig = {
    * For WhatsApp, enter digits only with country code (e.g., "2348012345678") and no "+" or spaces.
    */
   contact: {
-    phoneDisplay: '+[Country Code] 000 000 0000',
-    phoneHref: 'tel:+000000000000',
-    whatsappNumber: '', // Configure digits with country code (e.g., "2348012345678") to activate direct WhatsApp routing
+    phoneDisplay: '+234 9161858969',
+    phoneHref: 'tel:+2349161858969',
+    whatsappNumber: '2349161858969',
     whatsappDefaultMessage:
       'Hello Sampejas Furnitures, I would like to discuss a custom furniture project.',
     email: 'hello@sampejasfurnitures.com',
-    location: 'Workshop & Consultation Address — Update in Site Config',
+    location: 'Abuja & Minna — Available nationwide across Nigeria',
   },
 
   /**
@@ -89,7 +89,7 @@ export const siteConfig = {
   ] as NavItem[],
 
   hero: {
-    kicker: 'Sampejas Furnitures',
+    kicker: '',
     headline: 'Furniture Crafted With Purpose. Spaces Designed To Last.',
     supportingText:
       'Thoughtfully designed and expertly crafted furniture solutions for homes, apartments and commercial spaces.',
@@ -128,7 +128,6 @@ export const siteConfig = {
   services: [
     {
       id: 'custom-wardrobes',
-      number: '01',
       title: 'Custom Wardrobes',
       description:
         'Floor-to-ceiling fitted wardrobes and walk-in dressing units designed around your storage habits, with well-organized shelving, drawers, and smooth hardware.',
@@ -139,7 +138,6 @@ export const siteConfig = {
     },
     {
       id: 'kitchen-cabinets',
-      number: '02',
       title: 'Kitchen Cabinets',
       description:
         'Durable, well-proportioned kitchen cabinetry and islands crafted for daily workflow, clean surfaces, and dependable storage across modern cooking spaces.',
@@ -150,7 +148,6 @@ export const siteConfig = {
     },
     {
       id: 'bedroom-furniture',
-      number: '03',
       title: 'Bedroom Furniture',
       description:
         'Solid bed frames, tailored headboards, bedside drawers, and coordinated dressing tables crafted to bring warmth, order, and comfort into private spaces.',
@@ -161,7 +158,6 @@ export const siteConfig = {
     },
     {
       id: 'tv-consoles',
-      number: '04',
       title: 'TV Consoles & Entertainment Units',
       description:
         'Wall-mounted and freestanding media consoles with clean lines, concealed cable routing, and balanced shelving for living rooms and lounges.',
@@ -172,7 +168,6 @@ export const siteConfig = {
     },
     {
       id: 'storage-solutions',
-      number: '05',
       title: 'Storage Solutions',
       description:
         'Built-in shelving, display cabinets, utility cupboards, and multi-purpose wall units tailored to make full, orderly use of corners and alcoves.',
@@ -183,7 +178,6 @@ export const siteConfig = {
     },
     {
       id: 'custom-installations',
-      number: '06',
       title: 'Custom Furniture & Installations',
       description:
         'Made-to-order pieces and full-room wood installations for apartments, residences, and commercial environments requiring cohesive interior woodwork.',
@@ -270,31 +264,26 @@ export const siteConfig = {
       'Every piece we produce is guided by practical workmanship, clean proportions, and respect for the space it will occupy.',
     pillars: [
       {
-        number: '01',
         title: 'Attention to Detail',
         description:
           'Careful alignment of doors, clean edge work, and neat joints ensure every piece looks settled and balanced up close.',
       },
       {
-        number: '02',
         title: 'Functional & Thoughtful Designs',
         description:
           'Layouts are planned for real daily use—making storage accessible, proportions comfortable, and circulation unobstructed.',
       },
       {
-        number: '03',
         title: 'Quality Finishing',
         description:
           'Smooth, consistent surface preparation and durable hardware give each installation a refined finish that holds up over time.',
       },
       {
-        number: '04',
         title: 'Practical Experience',
         description:
           'Hands-on production and installation experience helps us anticipate site conditions and solve spatial challenges cleanly.',
       },
       {
-        number: '05',
         title: 'Custom Solutions for Individual Spaces',
         description:
           'Rather than forcing standard sizes into unique rooms, we build furniture around your exact dimensions and project requirements.',

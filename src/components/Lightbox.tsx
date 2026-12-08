@@ -74,12 +74,7 @@ export function Lightbox({
             onClick={(e) => e.stopPropagation()}
             className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4"
           >
-            <div className="flex items-center gap-3 text-xs tracking-[0.12em] text-[#D4BFB1]">
-              <span className="tabular-nums">
-                {String(activeIndex + 1).padStart(2, '0')} /{' '}
-                {String(projects.length).padStart(2, '0')}
-              </span>
-              <span aria-hidden="true">·</span>
+            <div className="flex items-center text-[13px] tracking-[0.06em] text-[#D4BFB1]">
               <span>{activeProject.category}</span>
             </div>
 

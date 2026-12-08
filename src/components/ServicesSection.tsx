@@ -100,14 +100,9 @@ export function ServicesSection({ onSelectCategory }: ServicesSectionProps) {
 
                     <div className="mt-6 flex flex-1 flex-col justify-between border-t border-[#532D16]/14 pt-5">
                       <div>
-                        <div className="flex items-baseline justify-between gap-4">
-                          <h3 className="font-serif text-[26px] leading-[1.2] font-normal text-[#231710] sm:text-[29px]">
-                            {service.title}
-                          </h3>
-                          <span className="shrink-0 font-sans text-xs font-medium tabular-nums text-[#907462]">
-                            {service.number}
-                          </span>
-                        </div>
+                        <h3 className="font-serif text-[26px] leading-[1.2] font-normal text-[#231710] sm:text-[29px]">
+                          {service.title}
+                        </h3>
                         <p className="mt-3 max-w-[54ch] text-[14.5px] leading-[1.7] text-[#5C493E]">
                           {service.description}
                         </p>

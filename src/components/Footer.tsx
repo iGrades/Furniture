@@ -31,13 +31,22 @@ export function Footer() {
                 handleLinkClick('#home');
               }}
               aria-label={`${siteConfig.brand.name} — Back to top`}
-              className="inline-block"
+              className="inline-flex items-center gap-3.5"
             >
               <img
                 src={siteConfig.brand.logoPath}
-                alt={siteConfig.brand.name}
-                className="h-24 w-auto object-contain mix-blend-multiply sm:h-28"
+                alt=""
+                aria-hidden="true"
+                className="h-14 w-auto object-contain sm:h-16"
               />
+              <div>
+                <span className="block font-serif text-[26px] leading-none font-medium tracking-[0.02em] text-[#532D16] sm:text-[28px]">
+                  {siteConfig.brand.name}
+                </span>
+                <span className="mt-1.5 block font-serif text-[14px] italic text-[#A96C3E]">
+                  {siteConfig.brand.tagline}
+                </span>
+              </div>
             </a>
             <p className="mt-5 max-w-sm text-[14px] leading-[1.7] text-[#5C493E]">
               {siteConfig.brand.footerDescription}

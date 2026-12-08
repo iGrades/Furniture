@@ -69,21 +69,25 @@ export function Navbar({ activeSection }: NavbarProps) {
               handleNavClick('#home');
             }}
             aria-label={`${siteConfig.brand.name} — Back to top`}
-            className={`group flex shrink-0 items-center transition-colors duration-300 ${
-              isScrolled
-                ? 'bg-transparent p-0'
-                : 'bg-white/95 px-2.5 py-1 shadow-xs'
-            }`}
+            className="group flex shrink-0 items-center gap-3 whitespace-nowrap"
           >
             <img
               src={siteConfig.brand.logoPath}
-              alt={siteConfig.brand.name}
-              className={`w-auto object-contain transition-transform duration-300 ${
+              alt=""
+              aria-hidden="true"
+              className={`h-10 w-auto object-contain transition-all duration-300 lg:h-11 ${
                 isScrolled
-                  ? 'h-12 mix-blend-multiply lg:h-14'
-                  : 'h-11 lg:h-12'
+                  ? ''
+                  : 'drop-shadow-[0_1px_8px_rgba(250,248,245,0.28)]'
               }`}
             />
+            <span
+              className={`font-serif text-[21px] font-medium tracking-[0.02em] transition-colors duration-300 lg:text-[23px] ${
+                isScrolled ? 'text-[#532D16]' : 'text-[#FAF8F5]'
+              }`}
+            >
+              {siteConfig.brand.name}
+            </span>
           </a>
 
           {/* Zone 2: Desktop Navigation Links */}
@@ -173,11 +177,17 @@ export function Navbar({ activeSection }: NavbarProps) {
             className="fixed inset-0 z-50 flex flex-col bg-[#FAF8F5] md:hidden"
           >
             <div className="flex h-16 items-center justify-between border-b border-[#532D16]/12 px-5">
-              <img
-                src={siteConfig.brand.logoPath}
-                alt={siteConfig.brand.name}
-                className="h-12 w-auto object-contain mix-blend-multiply"
-              />
+              <div className="flex items-center gap-2.5">
+                <img
+                  src={siteConfig.brand.logoPath}
+                  alt=""
+                  aria-hidden="true"
+                  className="h-9 w-auto object-contain"
+                />
+                <span className="font-serif text-[20px] font-medium tracking-[0.02em] text-[#532D16]">
+                  {siteConfig.brand.name}
+                </span>
+              </div>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
@@ -211,12 +221,9 @@ export function Navbar({ activeSection }: NavbarProps) {
                         e.preventDefault();
                         handleNavClick(item.href);
                       }}
-                      className="flex min-h-[56px] items-center justify-between font-serif text-3xl font-normal text-[#231710] transition-colors hover:text-[#A96C3E]"
+                      className="flex min-h-[56px] items-center font-serif text-3xl font-normal text-[#231710] transition-colors hover:text-[#A96C3E]"
                     >
                       <span>{item.label}</span>
-                      <span className="font-sans text-xs tabular-nums text-[#907462]">
-                        0{index + 1}
-                      </span>
                     </a>
                   </motion.li>
                 ))}

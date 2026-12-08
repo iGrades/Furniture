@@ -28,11 +28,6 @@ export function PortfolioSection({
           (project) => project.category === selectedCategory
         );
 
-  const getCategoryCount = (category: PortfolioCategory) => {
-    if (category === 'All') return siteConfig.portfolioProjects.length;
-    return siteConfig.portfolioProjects.filter((p) => p.category === category).length;
-  };
-
   const getItemGridClasses = (
     project: PortfolioProject,
     index: number,
@@ -133,7 +128,6 @@ export function PortfolioSection({
           >
             {siteConfig.portfolioCategories.map((category) => {
               const isSelected = selectedCategory === category;
-              const count = getCategoryCount(category);
 
               return (
                 <button
@@ -152,9 +146,6 @@ export function PortfolioSection({
                   }`}
                 >
                   <span>{category === 'All' ? 'All Projects' : category}</span>
-                  <span className="ml-1.5 text-[11px] tabular-nums text-[#907462]">
-                    {String(count).padStart(2, '0')}
-                  </span>
                   <span
                     aria-hidden="true"
                     className={`absolute inset-x-0 bottom-0 h-[1.5px] origin-left bg-[#A96C3E] transition-transform duration-200 ${

@@ -37,10 +37,10 @@ export function WhyChooseUsSection() {
 
           {/* Right Typographic Pillars List */}
           <div className="lg:col-span-7">
-            <ol className="divide-y divide-[#532D16]/14 border-y border-[#532D16]/14">
+            <ul className="divide-y divide-[#532D16]/14 border-y border-[#532D16]/14">
               {siteConfig.whyChooseUs.pillars.map((pillar, index) => (
                 <motion.li
-                  key={pillar.number}
+                  key={pillar.title}
                   initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
@@ -49,22 +49,17 @@ export function WhyChooseUsSection() {
                     delay: shouldReduceMotion ? 0 : index * 0.06,
                     ease: [0.16, 1, 0.3, 1],
                   }}
-                  className="group grid grid-cols-1 gap-3 py-8 sm:grid-cols-12 sm:gap-6 sm:py-9"
+                  className="group py-8 sm:py-9"
                 >
-                  <span className="font-sans text-xs font-medium tracking-[0.1em] tabular-nums text-[#A96C3E] sm:col-span-2 sm:pt-1.5">
-                    {pillar.number}
-                  </span>
-                  <div className="sm:col-span-10">
-                    <h3 className="font-serif text-[25px] leading-[1.2] font-normal text-[#231710] transition-colors duration-200 group-hover:text-[#532D16] sm:text-[28px]">
-                      {pillar.title}
-                    </h3>
-                    <p className="mt-2.5 max-w-[56ch] text-[14.5px] leading-[1.72] text-[#5C493E]">
-                      {pillar.description}
-                    </p>
-                  </div>
+                  <h3 className="font-serif text-[25px] leading-[1.2] font-normal text-[#231710] transition-colors duration-200 group-hover:text-[#532D16] sm:text-[28px]">
+                    {pillar.title}
+                  </h3>
+                  <p className="mt-2.5 max-w-[58ch] text-[14.5px] leading-[1.72] text-[#5C493E]">
+                    {pillar.description}
+                  </p>
                 </motion.li>
               ))}
-            </ol>
+            </ul>
           </div>
         </div>
       </div>
